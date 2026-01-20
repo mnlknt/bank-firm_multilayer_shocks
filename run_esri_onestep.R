@@ -1,5 +1,3 @@
-.libPaths(c("/home/anna/R/x86_64-pc-linux-gnu-library/4.4", .libPaths()))
-
 args <- commandArgs(trailingOnly = TRUE)
 if (length(args) < 4) {
   stop("Usage: run_esri_onestep.R <Wf.csv> <firms_kept.csv> <ess.csv> <outdir>")
