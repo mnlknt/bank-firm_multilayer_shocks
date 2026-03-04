@@ -43,13 +43,13 @@ for j in range(N2):
         continue
     else:
         firms.append(df2.firm_id[j]) #keep track of firm id!
-    row_pj = ipt_df.loc[p_j].astype(float)
-    denom  = row_pj.sum()
+    col_pj = ipt_df.loc[p_j].astype(float)
+    denom  = col_pj.sum()
     for p_i in ipt_df.columns:
         if denom == 0:
             s_pi_to_j = 0.0
         else:
-            s_pi_to_pj = row_pj.get(p_i, 0.0)
+            s_pi_to_pj = col_pj.get(p_i, 0.0)
             s_pi_to_j  = s_j_in * s_pi_to_pj / denom
         in_strength_by_sector[p_i][j] = s_pi_to_j
 
